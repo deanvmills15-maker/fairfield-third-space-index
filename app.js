@@ -100,6 +100,13 @@ function applyFilters() {
   });
 
   document.getElementById("count").textContent = visible;
+
+  const emptyState = document.getElementById("empty-state");
+  if (visible === 0) {
+    emptyState.classList.remove("hidden");
+  } else {
+    emptyState.classList.add("hidden");
+  }
 }
 
 // ── Presets ──

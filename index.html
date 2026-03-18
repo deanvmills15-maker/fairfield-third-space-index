@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fairfield University — Third-Space Index</title>
+  <link rel="icon" type="image/png" href="Gemini_Generated_Image_61kk7h61kk7h61kk.png">
+  <meta property="og:title" content="Fairfield University — Third-Space Index">
+  <meta property="og:description" content="Find the best spots on campus to study, hang out, or work in groups.">
+  <meta property="og:image" content="Gemini_Generated_Image_61kk7h61kk7h61kk.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,8 +18,13 @@
   <!-- LEFT PANEL -->
   <aside id="panel">
     <header class="panel-header">
-      <h1>Third-Space Index</h1>
-      <p class="subtitle">Fairfield University</p>
+      <div class="panel-hero">
+        <img src="Gemini_Generated_Image_61kk7h61kk7h61kk.png" alt="Find your spot" class="panel-hero-img">
+        <div class="panel-hero-overlay">
+          <h1>Third-Space Index</h1>
+          <p class="subtitle">Fairfield University</p>
+        </div>
+      </div>
     </header>
 
     <div class="filter-section">
@@ -47,6 +56,11 @@
   <!-- RIGHT: MAP -->
   <main id="map-container">
     <div id="map"></div>
+    <div id="empty-state" class="empty-state hidden">
+      <img src="Gemini_Generated_Image_61kk7h61kk7h61kk.png" alt="No spots found">
+      <p class="empty-title">They've all fled.</p>
+      <p class="empty-sub">No spots match your filters. Ease up on the sliders.</p>
+    </div>
   </main>
 
   <!-- DETAIL PANEL (hidden by default, slides in on pin click) -->
