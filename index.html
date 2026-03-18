@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fairfield University — Third-Space Index</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- LEFT PANEL -->
+  <aside id="panel">
+    <header class="panel-header">
+      <h1>Third-Space Index</h1>
+      <p class="subtitle">Fairfield University</p>
+    </header>
+
+    <div class="filter-section">
+      <h2>Filters</h2>
+      <p class="filter-hint">Set minimum scores to filter the map pins.</p>
+
+      <div class="slider-group" id="slider-container">
+        <!-- sliders injected by JS -->
+      </div>
+
+      <button id="reset-btn">Reset All Filters</button>
+    </div>
+
+    <div class="filter-section">
+      <h2>Quick Presets</h2>
+      <div class="preset-grid">
+        <button class="preset-btn" data-preset="solo-study">Solo Study</button>
+        <button class="preset-btn" data-preset="group-work">Group Work</button>
+        <button class="preset-btn" data-preset="chill-hangout">Chill Hangout</button>
+        <button class="preset-btn" data-preset="caffeine-run">Caffeine &amp; Cram</button>
+      </div>
+    </div>
+
+    <div class="results-count">
+      Showing <span id="count">15</span> of 15 locations
+    </div>
+  </aside>
+
+  <!-- RIGHT: MAP -->
+  <main id="map-container">
+    <div id="map"></div>
+  </main>
+
+  <!-- DETAIL PANEL (hidden by default, slides in on pin click) -->
+  <div id="detail-panel" class="detail-panel hidden">
+    <button id="detail-close">&times;</button>
+    <div id="detail-content"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
